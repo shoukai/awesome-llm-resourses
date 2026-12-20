@@ -142,6 +142,7 @@ RAG 系统的核心组件之一是向量数据库，用于存储和检索文本�
 | [Aider](https://github.com/paul-gauthier/aider) | 命令行工具，让AI帮助编写和修改代码 | [![GitHub stars](https://img.shields.io/github/stars/paul-gauthier/aider.svg?style=flat-square)](https://github.com/paul-gauthier/aider/stargazers) | [![Last commit](https://img.shields.io/github/last-commit/paul-gauthier/aider.svg?style=flat-square)](https://github.com/paul-gauthier/aider/commits) |
 | [Continue](https://github.com/continuedev/continue) | 开源编辑器智能体，帮助开发者编写代码 | [![GitHub stars](https://img.shields.io/github/stars/continuedev/continue.svg?style=flat-square)](https://github.com/continuedev/continue/stargazers) | [![Last commit](https://img.shields.io/github/last-commit/continuedev/continue.svg?style=flat-square)](https://github.com/continuedev/continue/commits) |
 | [Smol-ai/developer](https://github.com/smol-ai/developer) | 使用自然语言构建复杂软件的智能体 | [![GitHub stars](https://img.shields.io/github/stars/smol-ai/developer.svg?style=flat-square)](https://github.com/smol-ai/developer/stargazers) | [![Last commit](https://img.shields.io/github/last-commit/smol-ai/developer.svg?style=flat-square)](https://github.com/smol-ai/developer/commits) |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - |
 
 
 ### 智能体评估与基准
